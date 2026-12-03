@@ -1,5 +1,19 @@
 [
   {
+    "id": "2026-12-04-policy_ebp",
+    "stream": "POLICY_EBP",
+    "date": "2026-12-04",
+    "title": "[POLICY·EBP 브리핑] 백스쿼트 훈련 방식(PBT·RIR·VBT)에 따른 기계적 출력과 점프 반응 비교: 무작위 교차 연구 (PMID: 43129773)",
+    "summary": "훈련된 단거리 선수 18명을 대상으로 백스쿼트 시 퍼센트 기반 훈련(PBT), 예비 반복 횟수(RIR), 속도 기반 훈련(VBT) 간의 급성 기계적 출력 및 점프 반응을 비교한 무작위 교차 연구입니다. VBT는 PBT 및 RIR에 비해 반복 횟수와 세션 부하가 낮았으나, 세션 수준의 기계적 출력이나 운동 후 점프 반응에서는 조건 간 통계적으로 유의한 차이가 없었습니다.",
+    "tags": [
+      "#RCT저널브리핑",
+      "#운동제어_운동학습"
+    ],
+    "pmid": "43129773",
+    "path": "reports/policy/2026-12-04-policy_ebp.html",
+    "prompt_version": 2
+  },
+  {
     "id": "2026-12-03-policy_ebp",
     "stream": "POLICY_EBP",
     "date": "2026-12-03",
