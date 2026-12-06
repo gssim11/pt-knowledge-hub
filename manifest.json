@@ -1,5 +1,49 @@
 [
   {
+    "id": "2026-12-06-policy_ebp",
+    "stream": "POLICY_EBP",
+    "date": "2026-12-06",
+    "title": "Effects of 10% Versus 30% Velocity Loss Thresholds on Strength and Explosive Performance in Trained Female Collegiate Athletes: A Randomized Parallel-Group Trial",
+    "summary": "훈련된 여대생 운동선수를 대상으로 8주간 Smith-machine 스쿼트 훈련 시 10%와 30%의 속도 손실 임계값(velocity-loss thresholds)이 최대 근력 및 폭발적 수행력에 미치는 영향을 비교한 무작위 평행군 대조 연구입니다. 30% 그룹은 1RM 스쿼트 근력 향상에 유리하였고, 10% 그룹은 제자리롱제프와 30m 스프린트 기록 향상에 유리한 것으로 나타났습니다.",
+    "tags": [
+      "#운동제어_운동학습",
+      "#RCT저널브리핑"
+    ],
+    "pmid": "43129759",
+    "path": "reports/policy/2026-12-06-policy_ebp.html",
+    "prompt_version": 2
+  },
+  {
+    "id": "2026-12-06-clinical",
+    "stream": "CLINICAL",
+    "date": "2026-12-06",
+    "title": "완전 척수손상 환자의 Cybathlon 2024 FES 자전거 54주 주기화 훈련에 따른 종단적 적응: 단일사례 연구",
+    "summary": "완전 T10-T12 척수손상 남성 환자를 대상으로 54주간 기능적 전기자극(FES) 자전거 훈련을 적용한 단일사례 연구로, 1960m 타임트라이얼 기록 단축 및 FES 유발 무릎 펴기 힘의 증가를 기술적 관찰로 보고했습니다.",
+    "tags": [
+      "#로봇_보행재활",
+      "#자율신경계",
+      "#심폐재활_CPET"
+    ],
+    "pmid": "43140130",
+    "path": "reports/clinical/2026-12-06-clinical.html",
+    "prompt_version": 2
+  },
+  {
+    "id": "2026-12-06-neuro",
+    "stream": "NEURO",
+    "date": "2026-12-06",
+    "title": "Volitional control of neural dynamics supported by brain state-informed task initiation",
+    "summary": "This study investigated whether spontaneous fluctuations in pre-task sensorimotor alpha activity constrain subsequent volitional alpha desynchronization and if aligning cue onset to high-alpha states enhances controllability. Using retrospective EEG analysis and a prospective controlled experiment with twenty-eight right-handed adults, state-dependent cueing produced significantly larger modulation during the feedback period compared to open-loop cueing.",
+    "tags": [
+      "#신경가소성",
+      "#운동제어_운동학습",
+      "#뇌파_운동심상(EEG-MI)"
+    ],
+    "pmid": "43139649",
+    "path": "reports/neuro/2026-12-06-neuro.html",
+    "prompt_version": 2
+  },
+  {
     "id": "2026-12-05-policy_ebp",
     "stream": "POLICY_EBP",
     "date": "2026-12-05",
