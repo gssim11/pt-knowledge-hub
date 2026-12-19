@@ -1,5 +1,33 @@
 [
   {
+    "id": "2026-12-19-policy_ebp",
+    "stream": "POLICY_EBP",
+    "date": "2026-12-19",
+    "title": "온라인 웹 기반 'Breakfast Game'을 활용한 전략 중심 인지 훈련(Emphasis Change Approach)의 멀티태스킹 및 실행 제어 효과: 파일럿 무작위대조시험 비평",
+    "summary": "고령자를 위한 온라인 웹 기반 Breakfast Game을 이용한 강조 변화(Emphasis Change) 훈련의 멀티태스킹 및 실행 제어 능력 향상 효과를 평가한 파일럿 RCT 논문입니다. 38명의 건강한 고령자를 대상으로 한 연구에서 대조군 대비 멀티태스킹 정확도 및 실행 제어 복합 점수의 유의한 향상이 관찰되었습니다.",
+    "tags": [
+      "#운동제어_운동학습",
+      "#RCT저널브리핑"
+    ],
+    "pmid": "43210464",
+    "path": "reports/policy/2026-12-19-policy_ebp.html",
+    "prompt_version": 2
+  },
+  {
+    "id": "2026-12-19-clinical",
+    "stream": "CLINICAL",
+    "date": "2026-12-19",
+    "title": "뇌졸중 후 재활에서 골격근-뇌 소통: 근육 리모델링과 운동 반응성의 역할",
+    "summary": "본 문헌은 뇌졸중 후 마비 측 골격근의 구조적, 대사적, 신경근육적 리모델링이 운동 반응성 및 말초 신호 전달에 미치는 영향을 고찰한 서사적 리뷰 논문입니다. 젖산, 키누레닌 대사, 숙신산, FNDC5/이리신, 세포외 소포체의 다섯 가지 후보 경로를 검토하였으나, 인과 관계 규명은 아직 미해결 과제로 남아 있습니다.",
+    "tags": [
+      "#신경가소성",
+      "#심폐재활_CPET"
+    ],
+    "pmid": "43205719",
+    "path": "reports/clinical/2026-12-19-clinical.html",
+    "prompt_version": 2
+  },
+  {
     "id": "2026-12-18-policy_ebp",
     "stream": "POLICY_EBP",
     "date": "2026-12-18",
