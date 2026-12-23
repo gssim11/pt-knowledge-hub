@@ -1,5 +1,34 @@
 [
   {
+    "id": "2026-12-23-policy_ebp",
+    "stream": "POLICY_EBP",
+    "date": "2026-12-23",
+    "title": "Levodopa and Long-Term Stroke Recovery: 12-Month Follow-Up of the ESTREL Randomized Clinical Trial",
+    "summary": "ESTREL 임상시험의 12개월 장기 추적 관찰 결과, 급성 뇌졸중 환자에게 표준 재활치료와 병행한 레보도파(Levodopa) 투여는 1년 내 운동 기능 회복을 향상시키지 못한 것으로 나타났습니다. 12개월 시점의 Fugl-Meyer 총점 및 이차 평가 변수(NIHSS, mRS, RMI) 모두 대조군과 유의한 차이가 없었습니다.",
+    "tags": [
+      "#운동제어_운동학습",
+      "#신경가소성",
+      "#RCT저널브리핑"
+    ],
+    "pmid": "43226477",
+    "path": "reports/policy/2026-12-23-policy_ebp.html",
+    "prompt_version": 2
+  },
+  {
+    "id": "2026-12-23-clinical",
+    "stream": "CLINICAL",
+    "date": "2026-12-23",
+    "title": "척수손상 수동 휠체어 사용자의 상지 근력 비교: 체계적 문헌고찰 및 메타분석",
+    "summary": "본 체계적 문헌고찰 및 메타분석 연구는 척수손상을 가진 수동 휠체어 사용자 321명을 포함한 13개 연구를 분석하여 상지 근력의 특성을 비교했습니다. 팔꿉 굽힘근 및 악력은 척수손상 그룹에서 더 컸으며, 어깨 가쪽돌림 근력은 민감도 분석 후 대조군에서 더 컸습니다.",
+    "tags": [
+      "#심폐재활_CPET",
+      "#운동제어_운동학습"
+    ],
+    "pmid": "43227353",
+    "path": "reports/clinical/2026-12-23-clinical.html",
+    "prompt_version": 2
+  },
+  {
     "id": "2026-12-22-clinical",
     "stream": "CLINICAL",
     "date": "2026-12-22",
