@@ -1,5 +1,48 @@
 [
   {
+    "id": "2026-12-24-policy_ebp",
+    "stream": "POLICY_EBP",
+    "date": "2026-12-24",
+    "title": "PMID: 43232774 - 경피적 이개 미주신경 자극(taVNS)이 불면증 환자의 뇌파(EEG) 및 수면에 미치는 영향",
+    "summary": "불면증 환자를 대상으로 1개월간 경피적 이개 미주신경 자극(taVNS)을 적용한 대조군 연구 결과, 주관적 수면 질 향상, 실제 수면 시간 증가, 렘수면 비율 증가 및 N3 단계 뇌파 복잡도 감소 등이 관찰되었습니다. 또한 웨어러블 이어 EEG(ear-EEG)의 수면 모니터링 가능성이 제시되었습니다.",
+    "tags": [
+      "#자율신경계",
+      "#RCT저널브리핑"
+    ],
+    "pmid": "43232774",
+    "path": "reports/policy/2026-12-24-policy_ebp.html",
+    "prompt_version": 2
+  },
+  {
+    "id": "2026-12-24-clinical",
+    "stream": "CLINICAL",
+    "date": "2026-12-24",
+    "title": "Apexa: 상지 뇌졸중 재활을 위한 게이미피케이션 기반 단일 웹캠 마커리스 브라우저 시스템의 설계 및 기술 검증 연구",
+    "summary": "본 연구는 저사양 하드웨어에서 구동되는 단일 웹캠 기반의 마커리스 상지 뇌졸중 재활 웹 시스템인 Apexa의 설계 및 기술적 검증을 수행했습니다. 프로버넌스 태그가 지정된 관절가동범위(ROM), SPARC 평활도 지표, 체간 보상 플래그를 투명하게 계산하며, 실제 환자 대상 임상 시험 없이 기술적 가능성과 한계를 평가했습니다.",
+    "tags": [
+      "#운동제어_운동학습",
+      "#로봇_보행재활"
+    ],
+    "pmid": "43233477",
+    "path": "reports/clinical/2026-12-24-clinical.html",
+    "prompt_version": 2
+  },
+  {
+    "id": "2026-12-24-neuro",
+    "stream": "NEURO",
+    "date": "2026-12-24",
+    "title": "Pathway-Specific Modulation of Dorsal Premotor Area Using Cathodal HD-tDCS in Stroke Rehabilitation",
+    "summary": "This study developed a multimodal framework integrating cathodal HD-tDCS, TMS, and EEG in 14 chronic hemiparetic stroke patients to modulate contralesional dorsal premotor cortex (PMd) activity. Focal cathodal HD-tDCS reduced contralesional premotor influence and improved upper-limb motor performance, supported by changes in TMS motor evoked potential latency, clinical Fugl-Meyer assessments, and normalized EEG spectral power ratios.",
+    "tags": [
+      "#신경가소성",
+      "#운동제어_운동학습",
+      "#비침습뇌자극(tSMS)"
+    ],
+    "pmid": "43233212",
+    "path": "reports/neuro/2026-12-24-neuro.html",
+    "prompt_version": 2
+  },
+  {
     "id": "2026-12-23-policy_ebp",
     "stream": "POLICY_EBP",
     "date": "2026-12-23",
