@@ -1,5 +1,48 @@
 [
   {
+    "id": "2026-12-26-policy_ebp",
+    "stream": "POLICY_EBP",
+    "date": "2026-12-26",
+    "title": "원격 모니터링 홈트레이닝 시 단백질 보충이 고령자의 근육량 및 신체 기능에 미치는 영향: 탐색적 무작위대조시험 논문 비평",
+    "summary": "원격 모니터링 홈트레이닝을 수행하는 지역사회 거주 고령자를 대상으로 대두 단백질 보충제 병행이 제지방량 및 신체 기능에 미치는 영향을 평가한 탐색적 무작위대조시험입니다. 12주간의 중재 결과, 제지방량 및 골격근량 지수에서 대조군 대비 긍정적인 차이가 관찰되었으나 대규모 위장 대조군 연구가 추가로 필요합니다.",
+    "tags": [
+      "#심폐재활_CPET",
+      "#RCT저널브리핑"
+    ],
+    "pmid": "43238662",
+    "path": "reports/policy/2026-12-26-policy_ebp.html",
+    "prompt_version": 2
+  },
+  {
+    "id": "2026-12-26-clinical",
+    "stream": "CLINICAL",
+    "date": "2026-12-26",
+    "title": "뇌졸중 후 서킷 클래스 밸런스 트레이닝: 범위 문헌 고찰",
+    "summary": "뇌졸중 환자의 균형 능력과 이동성 향상을 위해 시행되는 서킷 클래스 3치료(CCT) 내 균형 훈련 과제들을 분석한 범위 문헌 고찰 연구입니다. 분석 결과, 기존 CCT 프로토콜은 주로 예측적 자세 조절에 집중되어 있으며 전체 자세 조절 시스템을 포괄하지 못하는 한계가 있음을 확인했습니다.",
+    "tags": [
+      "#운동제어_운동학습",
+      "#신경가소성"
+    ],
+    "pmid": "43241608",
+    "path": "reports/clinical/2026-12-26-clinical.html",
+    "prompt_version": 2
+  },
+  {
+    "id": "2026-12-26-neuro",
+    "stream": "NEURO",
+    "date": "2026-12-26",
+    "title": "Function-specific targeting of repetitive transcranial magnetic stimulation for action, motor control, and cognitive-motor integration",
+    "summary": "본 미니 리뷰 논문은 반복적 경두개자기자극(rTMS)의 효과가 고립된 피질 영역 자극이 아닌 분산된 운동 네트워크 내에서의 기능 특이적 타깃 선택에 좌우됨을 종합했습니다. 파킨슨병, 뇌졸중 후 운동 결손, 근긴점이상증, 운동실조, 뚜렛 증후군 등 주요 운동 장애와 건강한 개인의 미세 운동 조절, 운동 학습에 걸친 네트워크 기반 타깃팅 증거를 고찰했습니다.",
+    "tags": [
+      "#신경가소성",
+      "#운동제어_운동학습",
+      "#비침습뇌자극(tSMS)"
+    ],
+    "pmid": "43240787",
+    "path": "reports/neuro/2026-12-26-neuro.html",
+    "prompt_version": 2
+  },
+  {
     "id": "2026-12-25-policy_ebp",
     "stream": "POLICY_EBP",
     "date": "2026-12-25",
